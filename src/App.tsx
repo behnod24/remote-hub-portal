@@ -22,6 +22,7 @@ import CompanyOverview from '@/pages/company/overview'
 import CompanyProfile from '@/pages/company/profile'
 import CompanyTeam from '@/pages/company/team'
 import CompanyLocations from '@/pages/company/locations'
+import MobileWallet from '@/pages/MobileWallet'
 
 function App() {
   return (
@@ -53,6 +54,7 @@ function App() {
               <Route path="/blog" element={<Blog />} />
               <Route path="/about" element={<AboutUs />} />
               <Route path="/contact" element={<Contact />} />
+              <Route path="/mobile-wallet" element={<MobileWallet />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
           </main>
